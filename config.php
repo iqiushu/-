@@ -2,9 +2,9 @@
 // /mail-tracking/config.php
 
 define('DB_HOST', 'localhost');
-define('DB_USER', 'wuliu');
-define('DB_PASS', 'erRbcKcatPhSK32h');
-define('DB_NAME', 'wuliu');
+define('DB_USER', '');
+define('DB_PASS', '');
+define('DB_NAME', '');
 define('SITE_NAME', '邮件物流查询系统');
 define('SITE_VERSION', '1.0.0');
 
